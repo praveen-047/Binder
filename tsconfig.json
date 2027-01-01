@@ -2,5 +2,10 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true
+  },
+  "expo": {
+    "name": "Binder",
+    "slug": "binder",
+    "scheme": "binder",
   }
 }
